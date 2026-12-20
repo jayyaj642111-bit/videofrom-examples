@@ -1,0 +1,155 @@
+{
+  "_note": "Made with https://videofrom.org — template words, fill in your own details there. Licensed CC BY 4.0.",
+  "examples": [
+    {
+      "id": "santa-noah",
+      "inputs": {
+        "character": "santa",
+        "scene": "list",
+        "childName": "Noah",
+        "age": 6,
+        "city": "Denver",
+        "goodDeed": "shared your snack with a new friend at school",
+        "giftHint": "a red bike",
+        "pronoun": "he",
+        "locale": "en"
+      },
+      "script": "Ho, ho, ho! Merry Christmas, Noah! It's Santa Claus, calling from the room where I keep the Nice List. Can you believe you're 6 already? You're growing up so fast. The elves and I have been keeping a friendly eye on Denver all year long. And do you know what I heard? I heard that you shared your snack with a new friend at school. That made me very, very proud. So I checked my list. Then I checked it twice. And there it is, Noah: your name, right on the Nice List. I also heard you have been hoping for a red bike. Now, I can't spoil any surprises, but the elves are very busy in the workshop. Keep being kind to your family and your friends, and remember to get plenty of sleep on Christmas Eve. Rudolph and I will be flying by. Merry Christmas, Noah. Ho, ho, ho!",
+      "script_with_audio_tags": "[laughs] Ho, ho, ho! Merry Christmas, Noah! It's Santa Claus, calling from the room where I keep the Nice List. Can you believe you're 6 already? You're growing up so fast. The elves and I have been keeping a friendly eye on Denver all year long. And do you know what I heard? I heard that you shared your snack with a new friend at school. [warmly] That made me very, very proud. So I checked my list. Then I checked it twice. And there it is, Noah: your name, right on the Nice List. I also heard you have been hoping for a red bike. Now, I can't spoil any surprises, but the elves are very busy in the workshop. Keep being kind to your family and your friends, and remember to get plenty of sleep on Christmas Eve. Rudolph and I will be flying by. Merry Christmas, Noah. [laughs] Ho, ho, ho!"
+    },
+    {
+      "id": "mrs-claus-ava",
+      "inputs": {
+        "character": "mrs_claus",
+        "scene": "letter",
+        "childName": "Ava",
+        "age": 5,
+        "city": "Leeds",
+        "goodDeed": "helped your grandma water her plants every Sunday",
+        "giftHint": "a box of watercolor paints",
+        "pronoun": "she",
+        "locale": "en"
+      },
+      "script": "Hello there, Ava! Merry Christmas! It's Mrs. Claus, calling from the North Pole, where Santa is reading this year's letters by the fire. Santa told me you're 5 years old this year. My, how you've grown! We've been watching the snow fall all the way over in Leeds, you know. And I heard that you helped your grandma water her plants every Sunday. That's exactly the kind of kindness that makes Christmas magic. Santa checked his list twice, and I peeked over his shoulder. Your name, Ava, is right there on the Nice List! I also heard a little whisper about a box of watercolor paints. I won't spoil anything, but the elves have been very busy. Now, be sure to get a good night's sleep on Christmas Eve, and leave a cookie out for Santa. He loves them more than he admits. Merry Christmas, Ava. Lots of love from all of us at the North Pole!",
+      "script_with_audio_tags": "[warmly] Hello there, Ava! Merry Christmas! It's Mrs. Claus, calling from the North Pole, where Santa is reading this year's letters by the fire. Santa told me you're 5 years old this year. My, how you've grown! We've been watching the snow fall all the way over in Leeds, you know. And I heard that you helped your grandma water her plants every Sunday. [softly] That's exactly the kind of kindness that makes Christmas magic. Santa checked his list twice, and I peeked over his shoulder. Your name, Ava, is right there on the Nice List! I also heard a little whisper about a box of watercolor paints. I won't spoil anything, but the elves have been very busy. Now, be sure to get a good night's sleep on Christmas Eve, and leave a cookie out for Santa. He loves them more than he admits. [laughs] Merry Christmas, Ava. Lots of love from all of us at the North Pole!"
+    },
+    {
+      "id": "elf-leo",
+      "inputs": {
+        "character": "elf",
+        "scene": "workshop",
+        "childName": "Leo",
+        "age": 7,
+        "city": "Toronto",
+        "goodDeed": "cleaned up your toys without being asked",
+        "giftHint": "a dinosaur building set",
+        "pronoun": "he",
+        "locale": "en"
+      },
+      "script": "Hi, Leo! Merry Christmas! I'm the Head Elf, and I'm calling from the toy workshop! Can you hear all the hammering? Santa says you're 7 now. Wow! That's a very important age. I looked at the big map, and I found Toronto. It has a shiny little star on it! Guess what? We heard that you cleaned up your toys without being asked. The whole workshop cheered when we found out! I checked the Nice List myself, twice. Leo... is on it! I wasn't supposed to tell you, but I'm just too excited. And I might have heard something about a dinosaur building set. I can't say any more. Elf's honor! Santa wants you to keep being kind, listen to your grown-ups, and get to bed early on Christmas Eve. Okay, I have to get back to the toys. Merry Christmas, Leo! Bye-bye!",
+      "script_with_audio_tags": "[excited] Hi, Leo! Merry Christmas! I'm the Head Elf, and I'm calling from the toy workshop! Can you hear all the hammering? Santa says you're 7 now. Wow! That's a very important age. I looked at the big map, and I found Toronto. It has a shiny little star on it! Guess what? We heard that you cleaned up your toys without being asked. [laughs] The whole workshop cheered when we found out! I checked the Nice List myself, twice. Leo... is on it! [whispers] I wasn't supposed to tell you, but I'm just too excited. And I might have heard something about a dinosaur building set. I can't say any more. Elf's honor! Santa wants you to keep being kind, listen to your grown-ups, and get to bed early on Christmas Eve. Okay, I have to get back to the toys. Merry Christmas, Leo! [laughs] Bye-bye!"
+    },
+    {
+      "id": "class-room-12",
+      "inputs": {
+        "character": "santa",
+        "scene": "list",
+        "childName": "Room 12",
+        "city": "Portland",
+        "goodDeed": "collected canned food for the neighborhood pantry",
+        "giftHint": "Mia, Leo and Sam",
+        "pronoun": "class",
+        "locale": "en"
+      },
+      "script": "Ho, ho, ho! Merry Christmas, Room 12! It's Santa Claus, calling from the room where I keep the Nice List. Is everyone sitting comfortably? I asked your teacher to play this for the whole class, because I have some North Pole news for all of you. We have been keeping a friendly eye on your school in Portland all year long. I heard that this year you collected canned food for the neighborhood pantry. When the elves told me, the whole workshop cheered. So I checked my list. Then I checked it twice. And there it is: Room 12, every one of you, right on the Nice List. And a very special Christmas hello to Mia, Leo and Sam. Yes, you! The elves told me all about you. Before the holidays, I have one job for the whole class: be kind to each other, listen to your teacher, and give someone a smile every day. Merry Christmas, Room 12! Ho, ho, ho!",
+      "script_with_audio_tags": "[laughs] Ho, ho, ho! Merry Christmas, Room 12! It's Santa Claus, calling from the room where I keep the Nice List. Is everyone sitting comfortably? I asked your teacher to play this for the whole class, because I have some North Pole news for all of you. We have been keeping a friendly eye on your school in Portland all year long. I heard that this year you collected canned food for the neighborhood pantry. [warmly] When the elves told me, the whole workshop cheered. So I checked my list. Then I checked it twice. And there it is: Room 12, every one of you, right on the Nice List. And a very special Christmas hello to Mia, Leo and Sam. Yes, you! The elves told me all about you. Before the holidays, I have one job for the whole class: be kind to each other, listen to your teacher, and give someone a smile every day. Merry Christmas, Room 12! [laughs] Ho, ho, ho!"
+    },
+    {
+      "id": "class-room-12-elf",
+      "inputs": {
+        "character": "elf",
+        "scene": "workshop",
+        "childName": "Room 12",
+        "goodDeed": "read one hundred books together this term",
+        "giftHint": "",
+        "pronoun": "class",
+        "locale": "en"
+      },
+      "script": "Hi, Room 12! Merry Christmas! I'm the Head Elf, and I'm calling from the toy workshop! Can you hear all the hammering? Is everybody listening? Good! Santa asked me to call your whole class, and that almost never happens. I heard that this year you read one hundred books together this term. When the elves told me, the whole workshop cheered. I checked the Nice List myself, twice. Room 12... every one of you is on it! Don't tell Santa I told you first. Before the holidays, I have one job for the whole class: be kind to each other, listen to your teacher, and give someone a smile every day. Okay, I have to get back to the toys. Merry Christmas, Room 12! Bye-bye!",
+      "script_with_audio_tags": "[excited] Hi, Room 12! Merry Christmas! I'm the Head Elf, and I'm calling from the toy workshop! Can you hear all the hammering? Is everybody listening? Good! Santa asked me to call your whole class, and that almost never happens. I heard that this year you read one hundred books together this term. [warmly] When the elves told me, the whole workshop cheered. I checked the Nice List myself, twice. Room 12... every one of you is on it! [whispers] Don't tell Santa I told you first. Before the holidays, I have one job for the whole class: be kind to each other, listen to your teacher, and give someone a smile every day. Okay, I have to get back to the toys. Merry Christmas, Room 12! [laughs] Bye-bye!"
+    },
+    {
+      "id": "team-design",
+      "inputs": {
+        "character": "santa",
+        "scene": "workshop",
+        "childName": "The Design Team",
+        "goodDeed": "shipped the new app on time and still helped every other team",
+        "giftHint": "Priya, Tom and Ana",
+        "pronoun": "team",
+        "locale": "en"
+      },
+      "script": "Ho, ho, ho! Merry Christmas, Design Team! It's Santa Claus, calling from my workshop, where the elves are busy hammering and wrapping. I don't usually call grown-ups, but the elves insisted. They say your team works almost as hard as they do in December. I heard that this year you shipped the new app on time and still helped every other team. That is the kind of teamwork we usually only see at the North Pole. So I checked my list twice, and the whole team is on the Nice List. Even whoever keeps taking the last cookie in the kitchen. I'll let that one go. And a special thank-you to Priya, Tom and Ana. The elves asked me to say it, and so do I. Now, switch off those notifications, have one more mince pie than you should, and get some proper rest over the holidays. You've earned it. Merry Christmas, Design Team, and a very happy new year! Ho, ho, ho!",
+      "script_with_audio_tags": "[laughs] Ho, ho, ho! Merry Christmas, Design Team! It's Santa Claus, calling from my workshop, where the elves are busy hammering and wrapping. I don't usually call grown-ups, but the elves insisted. They say your team works almost as hard as they do in December. I heard that this year you shipped the new app on time and still helped every other team. [warmly] That is the kind of teamwork we usually only see at the North Pole. So I checked my list twice, and the whole team is on the Nice List. Even whoever keeps taking the last cookie in the kitchen. [laughs] I'll let that one go. And a special thank-you to Priya, Tom and Ana. The elves asked me to say it, and so do I. Now, switch off those notifications, have one more mince pie than you should, and get some proper rest over the holidays. You've earned it. Merry Christmas, Design Team, and a very happy new year! [laughs] Ho, ho, ho!"
+    },
+    {
+      "id": "team-design-mrs-claus",
+      "inputs": {
+        "character": "mrs_claus",
+        "scene": "sleigh",
+        "childName": "The Design Team",
+        "goodDeed": "answered every customer before the holidays",
+        "giftHint": "",
+        "pronoun": "team",
+        "locale": "en"
+      },
+      "script": "Hello, Design Team! Merry Christmas! It's Mrs. Claus, calling from the sleigh barn, where Santa is polishing the bells. I don't usually call grown-ups, but the elves insisted. They say your team works almost as hard as they do in December. I heard that this year you answered every customer before the holidays. That is the kind of teamwork we usually only see at the North Pole. Santa checked his list twice, and I peeked over his shoulder: the whole team is on the Nice List. Even whoever keeps taking the last cookie in the kitchen. Now, switch off those notifications, have one more mince pie than you should, and get some proper rest over the holidays. You've earned it. Merry Christmas, Design Team, and a very happy new year!",
+      "script_with_audio_tags": "[warmly] Hello, Design Team! Merry Christmas! It's Mrs. Claus, calling from the sleigh barn, where Santa is polishing the bells. I don't usually call grown-ups, but the elves insisted. They say your team works almost as hard as they do in December. I heard that this year you answered every customer before the holidays. [warmly] That is the kind of teamwork we usually only see at the North Pole. Santa checked his list twice, and I peeked over his shoulder: the whole team is on the Nice List. Even whoever keeps taking the last cookie in the kitchen. [laughs] Now, switch off those notifications, have one more mince pie than you should, and get some proper rest over the holidays. You've earned it. Merry Christmas, Design Team, and a very happy new year! [laughs]"
+    },
+    {
+      "id": "zh-santa-xiaoyu",
+      "inputs": {
+        "character": "santa",
+        "scene": "list",
+        "childName": "小雨",
+        "age": 5,
+        "city": "杭州",
+        "goodDeed": "每天帮妈妈摆好碗筷",
+        "giftHint": "一套恐龙积木",
+        "pronoun": "she",
+        "locale": "zh"
+      },
+      "script": "嚯嚯嚯！圣诞快乐，小雨！我是圣诞老人，我现在就在放好孩子名单的房间里。真不敢相信，你已经五岁了，长得可真快呀。这一整年，我和小精灵们都在远远地看着杭州，看着你呢。你知道我听说了什么吗？我听说你每天帮妈妈摆好碗筷。这让我非常、非常骄傲。所以我查了查我的名单，又仔仔细细查了第二遍。小雨，你的名字就在好孩子名单上！我还听说，你很想要一套恐龙积木。惊喜我可不能提前说，不过小精灵们已经在工坊里忙个不停啦。记得继续对家人和朋友好，平安夜要早点睡觉。我和驯鹿鲁道夫会从你家上空飞过的。圣诞快乐，小雨！嚯嚯嚯！",
+      "script_with_audio_tags": "[laughs] 嚯嚯嚯！圣诞快乐，小雨！我是圣诞老人，我现在就在放好孩子名单的房间里。真不敢相信，你已经五岁了，长得可真快呀。这一整年，我和小精灵们都在远远地看着杭州，看着你呢。你知道我听说了什么吗？我听说你每天帮妈妈摆好碗筷。[warmly] 这让我非常、非常骄傲。所以我查了查我的名单，又仔仔细细查了第二遍。小雨，你的名字就在好孩子名单上！我还听说，你很想要一套恐龙积木。惊喜我可不能提前说，不过小精灵们已经在工坊里忙个不停啦。记得继续对家人和朋友好，平安夜要早点睡觉。我和驯鹿鲁道夫会从你家上空飞过的。圣诞快乐，小雨！[laughs] 嚯嚯嚯！"
+    },
+    {
+      "id": "zh-class-da-yi-ban",
+      "inputs": {
+        "character": "santa",
+        "scene": "list",
+        "childName": "大一班",
+        "city": "成都",
+        "goodDeed": "一起照顾教室里的小绿植",
+        "giftHint": "朵朵、乐乐和安安",
+        "pronoun": "class",
+        "locale": "zh"
+      },
+      "script": "嚯嚯嚯！圣诞快乐，大一班！我是圣诞老人，我现在就在放好孩子名单的房间里。小朋友们都坐好了吗？我特地请老师把这段话放给全班听，因为北极有个好消息要告诉大家。这一整年，我们在北极也一直惦记着成都的你们呢。我听说，这学期你们一起照顾教室里的小绿植。小精灵们告诉我的时候，整个工坊都欢呼起来啦。名单我查了两遍。大一班的每一位小朋友，都在好孩子名单上！还要特别问候一下朵朵、乐乐和安安。对，就是你们！小精灵们跟我说了好多你们的事。放假之前，我要给全班布置一个小任务：互相友好，好好听老师的话，每天给身边的人一个微笑。圣诞快乐，大一班！北极的圣诞老人和小精灵们都爱你们！",
+      "script_with_audio_tags": "[laughs] 嚯嚯嚯！圣诞快乐，大一班！我是圣诞老人，我现在就在放好孩子名单的房间里。小朋友们都坐好了吗？我特地请老师把这段话放给全班听，因为北极有个好消息要告诉大家。这一整年，我们在北极也一直惦记着成都的你们呢。我听说，这学期你们一起照顾教室里的小绿植。[warmly] 小精灵们告诉我的时候，整个工坊都欢呼起来啦。名单我查了两遍。大一班的每一位小朋友，都在好孩子名单上！还要特别问候一下朵朵、乐乐和安安。对，就是你们！小精灵们跟我说了好多你们的事。放假之前，我要给全班布置一个小任务：互相友好，好好听老师的话，每天给身边的人一个微笑。圣诞快乐，大一班！北极的圣诞老人和小精灵们都爱你们！[laughs]"
+    },
+    {
+      "id": "zh-team-marketing",
+      "inputs": {
+        "character": "santa",
+        "scene": "workshop",
+        "childName": "市场部",
+        "goodDeed": "一起把年底的活动办得热热闹闹",
+        "giftHint": "小王、阿杰和琳琳",
+        "pronoun": "team",
+        "locale": "zh"
+      },
+      "script": "嚯嚯嚯！圣诞快乐，市场部！我是圣诞老人，我现在在玩具工坊里，小精灵们正忙着敲敲打打、包装礼物。我一般不给大人打电话，不过小精灵们非要我打。他们说，你们团队这一年忙起来，差不多跟北极工坊的十二月一样拼。我听说，今年你们一起把年底的活动办得热热闹闹。这样的团队合作，我们平时只在北极见过。名单我查了两遍：整个团队都在好孩子名单上。连总是拿走茶水间最后一块饼干的那位也在。这次就不追究啦。还要特别谢谢小王、阿杰和琳琳。小精灵们让我一定要说，我也想亲口说一声谢谢。放假的时候，把工作消息先关掉，多吃一块蛋糕，好好休息。这是你们应得的。圣诞快乐，市场部，也提前祝大家新年快乐！",
+      "script_with_audio_tags": "[laughs] 嚯嚯嚯！圣诞快乐，市场部！我是圣诞老人，我现在在玩具工坊里，小精灵们正忙着敲敲打打、包装礼物。我一般不给大人打电话，不过小精灵们非要我打。他们说，你们团队这一年忙起来，差不多跟北极工坊的十二月一样拼。我听说，今年你们一起把年底的活动办得热热闹闹。[warmly] 这样的团队合作，我们平时只在北极见过。名单我查了两遍：整个团队都在好孩子名单上。连总是拿走茶水间最后一块饼干的那位也在。[laughs] 这次就不追究啦。还要特别谢谢小王、阿杰和琳琳。小精灵们让我一定要说，我也想亲口说一声谢谢。放假的时候，把工作消息先关掉，多吃一块蛋糕，好好休息。这是你们应得的。圣诞快乐，市场部，也提前祝大家新年快乐！[laughs]"
+    }
+  ]
+}
