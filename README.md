@@ -100,12 +100,13 @@ prompts/README.md  how to write a good message
 prompts/en/        English scripts: Santa, Mrs. Claus, Head Elf, class, team, letter, certificate
 prompts/zh/        Chinese scripts: child, class, team, letter and certificate
 prompts/examples.json  all examples with their inputs, as data
-LICENSE            CC BY 4.0
+LICENSE            CC BY 4.0 (full text)
+NOTICE             copyright and the attribution line to copy
 ```
 
 ## License
 
-Text and images are licensed [CC BY 4.0](LICENSE). Credit VideoFrom and link back:
+Text and images are licensed [CC BY 4.0](LICENSE) (see [NOTICE](NOTICE)). Credit VideoFrom and link back:
 
 ```html
 <a href="https://videofrom.org">Santa greeting examples by VideoFrom</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
